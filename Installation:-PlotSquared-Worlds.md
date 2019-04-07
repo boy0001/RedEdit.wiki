@@ -13,7 +13,7 @@
  - [Download and installed](https://redis.io/) Redis
  - [RedEdit.jar](https://empcraft.com/rededit/download) in `/plugins`
  - [FastAsyncWorldEdit.jar](https://empcraft.com/fawe/download) in `/plugins`
- - [PlotSquared.jar](https://empcraft.com/fawe/download) in `/plugins` (using MySQL)
+ - [PlotSquared.jar](https://empcraft.com/fawe/download) in `/plugins` (All server nodes in the load balancing group must be directed to the same MySQL database in `storage.yml`)
 
 ## Installation:
 We are setting up a single load balancing Node, we can later copy this server for additional Nodes in the load balancing group.
