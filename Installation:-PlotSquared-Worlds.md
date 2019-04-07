@@ -2,10 +2,12 @@
  - PlotSquared worlds is a feature where players claim entire worlds as plots. 
  - RedEdit can be used to load balance these worlds between multiple servers (henceforth referred to as nodes).
  - All PlotSquared Worlds interaction (claiming, teleporting, etc) will transparently occur between nodes. 
+ - Example: BuildersRefuge (at time of writing) has 5 Nodes load balancing over 6000 plot worlds.
 
 ## Performance considerations:
  - PlotSquared worlds does not actively save chunks which are unmodified
  - There is an additional trim command `/anvil trimallflat <world>` which can be run on unloaded worlds.
+ - Worlds are unloaded automatically
 
 ## Requirements:
  - [Download and installed](https://redis.io/) Redis
